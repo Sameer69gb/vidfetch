@@ -40,7 +40,7 @@ def get_info():
             'quiet': False,
             'no_warnings': False,
             'skip_download': True,
-            'socket_timeout': 30,
+            'socket_timeout': 20,
         }
 
         if os.path.exists(COOKIES_PATH):
